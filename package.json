@@ -1,0 +1,23 @@
+{
+  "name": "gemma4-blood-test-tracker",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n vite,api -c cyan,magenta \"vite\" \"node --watch server.mjs\"",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.6",
+    "dexie": "^4.0.10",
+    "express": "^5.0.0",
+    "pdfjs-dist": "^4.7.76"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^4.0.0",
+    "concurrently": "^9.1.0",
+    "svelte": "^5.1.0",
+    "vite": "^5.4.10"
+  }
+}
